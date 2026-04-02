@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+</head>
+<body>
+
+<h2>Apply Leave</h2>
+
+<label for="type">Leave Type</label><br>
+<input id="type" placeholder="Leave Type" title="Leave Type"><br><br>
+
+<label for="start">Start Date</label><br>
+<input id="start" type="date" placeholder="Start Date" title="Start Date"><br><br>
+
+<label for="end">End Date</label><br>
+<input id="end" type="date" placeholder="End Date" title="End Date"><br><br>
+
+<label for="reason">Reason</label><br>
+<textarea id="reason" placeholder="Reason" title="Reason"></textarea><br><br>
+
+<button onclick="applyLeave()">Apply Leave</button>
+
+<h2>All Leave Requests</h2>
+<button onclick="loadLeaves()">Load Leaves</button>
+
+<ul id="leaveList"></ul>
+
+<ul id="leaveList"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
